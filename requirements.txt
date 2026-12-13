@@ -84,7 +84,7 @@ fastapi==0.141.1
     #   google-adk
 fastmcp==3.4.7
     # via agentic-workflow
-fastmcp-slim==3.4.7
+fastmcp-slim==4.2.8
     # via fastmcp
 frozenlist==1.8.0
     # via
